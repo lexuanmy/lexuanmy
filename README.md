@@ -18,7 +18,7 @@ I review open-source software for security vulnerabilities, coordinate responsib
 | --- | --- | --- |
 | **mysql-backup** | [SSH host key verification](https://github.com/databacker/mysql-backup/security/advisories/GHSA-g2rc-637p-f4f9) | [#563](https://github.com/databacker/mysql-backup/pull/563) |
 | **mysql-backup** | [Path traversal during restore](https://github.com/databacker/mysql-backup/security/advisories/GHSA-6mg4-pmrv-p8rg) | [#564](https://github.com/databacker/mysql-backup/pull/564) |
-| **mysql-backup** | [Credential exposure in storage URLs](https://github.com/databacker/mysql-backup/security/advisories/GHSA-77cc-r4r4-w8rc) | PR submitted |
+| **mysql-backup** | [Credential exposure in storage URLs](https://github.com/databacker/mysql-backup/security/advisories/GHSA-77cc-r4r4-w8rc) | [#565](https://github.com/databacker/mysql-backup/pull/565) |
 | **PiGallery2** | [Stored XSS in GPX map popups](https://github.com/bpatrik/pigallery2/security/advisories/GHSA-mm2c-wvwj-2g5g) | v4.0.0 |
 
 ## Behind the patch
