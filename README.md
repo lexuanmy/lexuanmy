@@ -1,11 +1,16 @@
 ![Le Xuan My — Independent Security Researcher](./banner.png)
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Security_Advisories-3-00C9A7?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Security_Advisories-4-00C9A7?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/Merged_PRs-2-8957E5?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/Open_Source-Contributor-2589FF?style=for-the-badge&logo=opensourceinitiative&logoColor=white">
 </p>
 
-I review open-source software for security issues and work with maintainers on patches and regression tests. I studied Information Security at FPT University.
+## About me
+
+I'm an independent security researcher based in Da Nang, Vietnam, with a degree in Information Security from FPT University.
+
+I review open-source software for security vulnerabilities, coordinate responsible disclosure with maintainers, and contribute patches and regression tests.
 
 ## Selected security work
 
@@ -13,6 +18,7 @@ I review open-source software for security issues and work with maintainers on p
 | --- | --- | --- |
 | **mysql-backup** | [SSH host key verification](https://github.com/databacker/mysql-backup/security/advisories/GHSA-g2rc-637p-f4f9) | [#563](https://github.com/databacker/mysql-backup/pull/563) |
 | **mysql-backup** | [Path traversal during restore](https://github.com/databacker/mysql-backup/security/advisories/GHSA-6mg4-pmrv-p8rg) | [#564](https://github.com/databacker/mysql-backup/pull/564) |
+| **mysql-backup** | [Credential exposure in storage URLs](https://github.com/databacker/mysql-backup/security/advisories/GHSA-77cc-r4r4-w8rc) | PR submitted |
 | **PiGallery2** | [Stored XSS in GPX map popups](https://github.com/bpatrik/pigallery2/security/advisories/GHSA-mm2c-wvwj-2g5g) | v4.0.0 |
 
 ## Behind the patch
@@ -28,6 +34,7 @@ Scheduled backups often run unattended. For [mysql-backup](https://github.com/da
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,go,js,ts,linux,bash,docker,git,github,vscode&perline=10" />
 </p>
+
 <h2>Contribution Activity</h2>
 
 <picture>
