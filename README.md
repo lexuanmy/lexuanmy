@@ -28,3 +28,12 @@ Scheduled backups often run unattended. For [mysql-backup](https://github.com/da
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,go,js,ts,linux,bash,docker,git,github,vscode&perline=10" />
 </p>
+## Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/lexuanmy/lexuanmy/profile-snake/snake-dark.svg">
+  <img alt="GitHub contribution snake"
+    width="100%"
+    src="https://raw.githubusercontent.com/lexuanmy/lexuanmy/profile-snake/snake.svg">
+</picture>
