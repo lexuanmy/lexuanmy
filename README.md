@@ -1,4 +1,9 @@
 ![Le Xuan My — Independent Security Researcher](./banner.png)
+<p align="center">
+  <img src="https://img.shields.io/badge/Security_Advisories-3-00C9A7?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Merged_PRs-2-8957E5?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Open_Source-Contributor-2589FF?style=for-the-badge&logo=opensourceinitiative&logoColor=white">
+</p>
 
 I review open-source software for security issues and work with maintainers on patches and regression tests. I studied Information Security at FPT University.
 
@@ -17,3 +22,9 @@ I review open-source software for security issues and work with maintainers on p
 Scheduled backups often run unattended. For [mysql-backup](https://github.com/databacker/mysql-backup/pull/563), I worked with the maintainer on a fix that checks the server key against `known_hosts`. Unknown hosts are rejected by default. A key mismatch always stops the connection.
 
 [View my merged pull requests in mysql-backup →](https://github.com/databacker/mysql-backup/pulls?q=is%3Apr+author%3Alexuanmy+is%3Amerged)
+
+## Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,go,js,ts,linux,bash,docker,git,github,vscode&perline=10" />
+</p>
