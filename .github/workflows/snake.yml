@@ -1,0 +1,47 @@
+name: Contribution Snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 19 * * *'
+
+permissions: {}
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: lexuanmy
+          outputs: |
+            dist/snake.svg?color_snake=#1256b8&color_dots=#e6edf5,#a0e8dd,#48cabb,#148b90,#126078
+            dist/snake-dark.svg?palette=github-dark&color_snake=#54ebcc&color_dots=#161f30,#163b60,#205d92,#3289cb,#74bfff
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snakes
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: snakes
+          path: dist
+      - run: test -s dist/snake.svg && test -s dist/snake-dark.svg
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: profile-snake
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
