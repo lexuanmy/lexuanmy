@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Security_Advisories-4-00C9A7?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Merged_PRs-2-8957E5?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Merged_PRs-3-8957E5?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/Open_Source-Contributor-2589FF?style=for-the-badge&logo=opensourceinitiative&logoColor=white">
 </p>
 
