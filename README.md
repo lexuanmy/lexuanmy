@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm an independent security researcher based in Da Nang, Vietnam, with a degree in Information Security from FPT University.
+I'm an independent security researcher based in Da Nang, Vietnam, with a degree in Information Security.
 
 I review open-source software for security vulnerabilities, coordinate responsible disclosure with maintainers, and contribute patches and regression tests.
 
